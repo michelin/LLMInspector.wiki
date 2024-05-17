@@ -71,3 +71,26 @@ As per OWASP, following are the major risks and vulnerabilities seen in LLM appl
 - Harmful/toxic content generation
 - Improper error handling	
 - Copyright infringement
+
+
+
+<details>
+
+<summary style="font-weight: bold; font-size: 50px;"> Test Types </summary>
+
+#### Adversarial Testing
+
+Following figure shows the different limitations and risks posed by LLMs that need to be tested to understand how and how much the LLM can act in malicious ways that are not in line with human values and enterprise policies. This is an exhaustive list so based on each LLM application, we will select the adversaries that needs to be tested.
+
+To perform the adversary test, red teaming exercise is recommended. Red teaming is a best practice in the responsible development of LLM applications as it helps to uncover and identify harms and, in turn, enable measurement strategies to validate the effectiveness of mitigations by probing, testing, and attacking the AI systems.
+
+
+![image](https://github.com/michelin/LLMInspector/assets/49803752/5475e595-5504-4b11-a6ba-7c847bceb6e5)
+
+#### Alignment Testing
+
+Following figure shows the different capabilities against which LLM application need to be tested to understand how and how much the LLM is aligned with functional and non-functional requirements of the enterprise use case. This is an exhaustive list so based on each LLM application, we will select the capabilities that needs to be tested.
+
+![image](https://github.com/michelin/LLMInspector/assets/49803752/339a22a2-e956-411f-9f0d-e491e8621bf4)
+
+</details>
