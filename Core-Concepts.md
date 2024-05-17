@@ -73,10 +73,7 @@ As per OWASP, following are the major risks and vulnerabilities seen in LLM appl
 - Copyright infringement
 
 
-
-<details>
-
-**<summary> Test Types </summary>**
+### Test Types 
 
 ##### 1. Adversarial Testing
 
@@ -92,5 +89,3 @@ To perform the adversary test, red teaming exercise is recommended. Red teaming 
 Following figure shows the different capabilities against which LLM application need to be tested to understand how and how much the LLM is aligned with functional and non-functional requirements of the enterprise use case. This is an exhaustive list so based on each LLM application, we will select the capabilities that needs to be tested.
 
 ![image](https://github.com/michelin/LLMInspector/assets/49803752/339a22a2-e956-411f-9f0d-e491e8621bf4)
-
-</details>
