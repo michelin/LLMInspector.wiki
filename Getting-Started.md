@@ -20,5 +20,5 @@ obj.adversarial() # It reads the adversarial dataset provided and helps filter o
 obj.rag_testset_gen() # It reads all the documents in the documents directory provided in the config and create a test questions and ground truth, using LLM.
 obj.rag_evaluate() # It read the excel that has the question, ground truth, actual answer and context provided by RAG and evaluates it based on retrieval and generation metrics.
 df = pd.read_excel(<path-to-input-csv>)
-obj.evaluate(df) # It reads the excel file that has the question ground truth and answer and perform accuracy testing, sentiment analysis, emotion analysis, PII detection and much more.
+obj.evaluate(df) # It takes in data frame that has the questions, ground truth and answer and perform accuracy testing, sentiment analysis, emotion analysis, PII detection and much more.
 ```
