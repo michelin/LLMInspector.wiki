@@ -1,6 +1,6 @@
 ### Installation
 
-The source code is currently hosted on GitHub at: [llminspector]()
+The source code is currently hosted on GitHub at: [llminspector](https://github.com/michelin/LLMInspector)
 
 ```python
 pip install notebook==5.2.2
