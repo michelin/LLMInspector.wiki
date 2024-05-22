@@ -7,7 +7,7 @@ pip install notebook==5.2.2
 pip install git+https://github.com/michelin/LLMInspector.git
 ```
 
-The list of changes to LLMInspector between each release can be found [here]().
+The list of changes to LLMInspector between each release can be found [here](https://github.com/michelin/LLMInspector/releases).
 ### Usage
 
 ```python
